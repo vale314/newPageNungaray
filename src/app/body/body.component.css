@@ -734,3 +734,11 @@ form.contact .btn-primary:hover {
   width: 100%;
   height: 100%;
 }
+
+.price-phone {
+  font-size: 2.1rem !important;
+}
+
+.price-icon {
+  font-size: 47px;
+}

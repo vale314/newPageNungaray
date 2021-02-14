@@ -1,4 +1,4 @@
-<nav class="pos-f-t navbar navbar-expand-lg main-navbar sticky-top">
+<nav class="navbar navbar-expand-lg main-navbar sticky-top">
   <div class="container-fluid">
     <a class="navbar-brand mb-1" href="#">
       <img src="assets/img/logo-light.png" alt="Logo" />
@@ -7,14 +7,15 @@
       class="navbar-toggler"
       type="button"
       aria-expanded="false"
-      (click)="isCollapsed = !isCollapsed"
-      (click)="click()"
+      data-toggle="collapse"
+      data-target="#navbarNav"
+      aria-controls="navbarNav"
     >
       <span class="navbar-toggler-icon">
         <i class="ion-navicon"></i>
       </span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarNav" collapse="isCollapsed">
+    <div class="collapse navbar-collapse" id="navbarNav">
       <div class="mr-auto"></div>
       <ul class="navbar-nav">
         <div class="d-block d-sm-block d-md-none">
@@ -24,7 +25,9 @@
           <a
             (click)="gPhotos()"
             class="nav-link smooth-link"
-            (click)="isCollapsed = !isCollapsed"
+            data-toggle="collapse"
+            data-target="#navbarNav"
+            aria-controls="navbarNav"
             >Fotos</a
           >
         </li>
@@ -32,7 +35,9 @@
           <a
             class="nav-link smooth-link"
             href="#features"
-            (click)="isCollapsed = !isCollapsed"
+            data-toggle="collapse"
+            data-target="#navbarNav"
+            aria-controls="navbarNav"
             >Conocenos</a
           >
         </li>
@@ -40,7 +45,9 @@
           <a
             class="nav-link smooth-link"
             href="#blog"
-            (click)="isCollapsed = !isCollapsed"
+            data-toggle="collapse"
+            data-target="#navbarNav"
+            aria-controls="navbarNav"
             >Blog</a
           >
         </li>
@@ -48,7 +55,9 @@
           <a
             class="nav-link smooth-link"
             href="#project"
-            (click)="isCollapsed = !isCollapsed"
+            data-toggle="collapse"
+            data-target="#navbarNav"
+            aria-controls="navbarNav"
             >Precios</a
           >
         </li>
@@ -57,7 +66,9 @@
         <a
           href="#contact"
           class="btn smooth-link align-middle btn-primary"
-          (click)="isCollapsed = !isCollapsed"
+          aria-controls="navbarNav"
+          data-target="#navbarNav"
+          aria-controls="navbarNav"
           >Contactanos</a
         >
       </form>

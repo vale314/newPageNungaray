@@ -1,3 +1,7 @@
+nav {
+  background-color: black;
+}
+
 .navbar-toggler {
   border-color: #fff;
   color: #fff;
@@ -106,4 +110,8 @@
 .navbar-collapse {
   background-color: #000;
   z-index: 10;
+}
+
+.navbar-collapse.collapse.in {
+  display: block !important;
 }
